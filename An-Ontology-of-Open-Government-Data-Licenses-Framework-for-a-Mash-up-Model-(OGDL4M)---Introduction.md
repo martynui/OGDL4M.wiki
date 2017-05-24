@@ -8,7 +8,7 @@ It represents knowledge coming from EU PSI Directives (2003 and 2013), EU Databa
 Stakeholders of Open Data coming from Public Sector need to deal with legal issues applied to datasets. This ontology could be used to develop tools of automatic legal rules check, reuse of data conditions check, mashup possibilities check, automatic generation of Adapters license - it is a key element for Linked Open Government Data.
 
 **Do we really need that?**
-Yes, our legal investigation discovered, that single Open License is a myth in global OGD domain. For example, in Spain reusers of OGD could be charged up to 100000EUR for violations of reuse rules. The ontology is a great tool to represent all risks and legal requirements applied to OGD in conceptual way, in machine understandable way. 
+Yes, our legal investigation discovered, that [single Open License is a myth in global OGD domain](https://github.com/martynui/OGDL4M/blob/master/Annex%202%20Survey.pdf). For example, in Spain reusers of OGD could be charged up to 100000EUR for violations of reuse rules. The ontology is a great tool to represent all risks and legal requirements applied to OGD in conceptual way, in machine understandable way. 
 
 **Metrics**
 Axiom	1702	
