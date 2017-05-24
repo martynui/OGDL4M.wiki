@@ -44,7 +44,7 @@ ontologies.
 3. State of the art of related ontologies describes the state of the art of related ontologies and answers these questions:
 Does any ontology already exist that can help to develop the new ontology? If there are any ontologies that can help to
 develop the new ontology, can the existing ontology be extended or linked to the new one? In our case several existing
-ontologies were taken in consideration and reused (e.g., [L4LOD](https://ns.inria.fr/l4lod/v2/l4lod_v2.html), [LKIF](http://www.estrellaproject.org/lkif-core/), [CopyrightOntology](http://rhizomik.net/html/ontologies/copyrightonto/), [Time](https://www.w3.org/TR/2016/WD-owl-time-20160712/), [DBO](http://wiki.dbpedia.org/services-resources/ontology)).
+ontologies were taken in consideration and [reused](https://github.com/martynui/OGDL4M/blob/master/The%20classes%20of%20the%20connected%20ontologies.pdf) (e.g., [L4LOD](https://ns.inria.fr/l4lod/v2/l4lod_v2.html), [LKIF](http://www.estrellaproject.org/lkif-core/), [CopyrightOntology](http://rhizomik.net/html/ontologies/copyrightonto/), [Time](https://www.w3.org/TR/2016/WD-owl-time-20160712/), [DBO](http://wiki.dbpedia.org/services-resources/ontology)).
 
 
 4. Formation of a list of all the relevant terminology and production of glossary is the process used to develop a
@@ -70,7 +70,7 @@ for use: Protégé or [yED](https://www.yworks.com/products/yed) with [Grafoo](w
 
 7. The Test step is dedicated to testing the ontology. The test is divided in two steps: first the authors model the Creative
 Commons licenses, Open Government License Canada v.2.0, UK OGL v.3.0 that are the use-cases chosen for the
-preliminary empirical testing. Secondly, using the [LIME editor](http://lime.cirsfid.unibo.it/) we annotate and connect the OGDL4M classes to
+[preliminary empirical testing](https://github.com/martynui/OGDL4M/blob/master/Empirical%20Tests%20of%20the%20OGDL4M.pdf). Secondly, using the [LIME editor](http://lime.cirsfid.unibo.it/) we annotate and connect the OGDL4M classes to
 the texts. Thirdly, we test the ontology by selected parameters.
 
 
